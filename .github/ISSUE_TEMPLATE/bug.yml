@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible problem with search, navigation or playback.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Never include credentials, account files, signed URLs or raw logs. Use private reporting for security issues.
+  - type: input
+    id: versions
+    attributes:
+      label: OS, mpv version and plugin version
+      placeholder: Windows 11, mpv 0.42.0, plugin 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce with a public title or media ID
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect and what happened instead?
+    validations:
+      required: true
